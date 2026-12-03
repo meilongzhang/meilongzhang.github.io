@@ -25,7 +25,14 @@
   var points = [];             // {x, y, t}
   var running = false;
 
+  // Hide the track while a mouse button is held (e.g. selecting text).
+  var pressed = false;
+  window.addEventListener('mousedown', function () { pressed = true; points = []; }, { passive: true });
+  window.addEventListener('mouseup', function () { pressed = false; }, { passive: true });
+  window.addEventListener('blur', function () { pressed = false; });
+
   window.addEventListener('mousemove', function (e) {
+    if (pressed || e.buttons) return;
     points.push({ x: e.clientX, y: e.clientY, t: performance.now() });
     if (!running) { running = true; requestAnimationFrame(draw); }
   }, { passive: true });
