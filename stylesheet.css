@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body, td, th, tr, p, a, li {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+body {
+  margin: 0;
+  padding: 20px 0 40px 0;
+  color: #222;
+}
+
+a {
+  color: #059669;
+  text-decoration: none;
+  text-shadow: none;
+}
+
+a:focus,
+a:hover {
+  color: #10b981;
+  text-decoration: none;
+}
+
+a.a2 {
+  color: #000;
+  text-shadow: none;
+}
+
+a.a2:hover {
+  color: #10b981;
+}
+
+b, .award {
+  color: #065f46;
+}
+
+.award {
+  font-weight: 700;
+  color: red;
+}
+
+strong {
+  font-weight: 700;
+}
+
+name {
+  font-size: 28px;
+}
+
+heading {
+  font-size: 25px;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-color: #34d399;
+}
+
+papertitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+table.section {
+  width: 100%;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+  margin: 0 auto;
+}
+
+.section-title {
+  padding: 20px 20px 0 20px;
+}
+
+.news-list {
+  padding: 0 20px;
+  margin: 8px 0 0 0;
+  list-style-position: inside;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.news-list li {
+  margin-bottom: 3px;
+}
+
+tr.highlight {
+  background-color: #ecfdf5;
+}
+
+td.thumb {
+  padding: 20px 10px 20px 20px;
+  width: 35%;
+  vertical-align: middle;
+}
+
+td.thumb img {
+  width: 100%;
+  max-width: 280px;
+  display: block;
+  margin: 0 auto;
+}
+
+.thumb-placeholder {
+  width: 160px;
+  height: 100px;
+  margin: 0 auto;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+  color: #065f46;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+td.desc {
+  padding: 20px;
+  width: 65%;
+  vertical-align: middle;
+}
+
+.venue {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.abstract {
+  display: none;
+  font-size: 13px;
+  text-align: justify;
+  color: #444;
+  margin-top: 6px;
+}
+
+.profile-img {
+  width: 100%;
+  max-width: 85%;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+
+.footer {
+  text-align: right;
+  font-size: 12px;
+  color: #888;
+  padding: 20px;
+}
+
+.footer a {
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .intro-row td { display: block; width: 100% !important; }
+  .profile-img { max-width: 55%; }
+  td.thumb, td.desc { display: block; width: auto; }
+}
+
+.list {
+  padding: 0 20px;
+  margin: 8px 0 0 0;
+  list-style: none;
+}
+
+.list li {
+  margin-bottom: 6px;
+}
+
+.list .date {
+  display: inline-block;
+  min-width: 110px;
+  color: #666;
+}
+
+td.logo {
+  padding: 12px 20px;
+  width: 15%;
+  vertical-align: middle;
+  text-align: center;
+}
+
+td.logo img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+td.exp {
+  padding: 12px 20px;
+  vertical-align: middle;
+}
+
+.bibtex {
+  display: none;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 11px;
+  background: #f6f8f7;
+  border: 1px solid #d1e7dd;
+  border-radius: 4px;
+  padding: 8px;
+  margin-top: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

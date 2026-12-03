@@ -1,541 +1,582 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mellon M. Zhang</title>
+  <meta name="author" content="Mellon M. Zhang">
   <meta name="description" content="This is the personal website of Mellon Zhang">
-
-  <!-- Fonts and Icons -->
-  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons" />
-
-  <!-- CSS Files -->
-  <link rel="stylesheet" href="/assets/css/all.min.css">
-  <link rel="stylesheet" href="/assets/css/academicons.min.css">
-  <link rel="stylesheet" href="/assets/css/main.css">
-  <link rel="canonical" href="/">
   <meta name="google-site-verification" content="o96rnKTfgYJIDLYLNQ61cg7CJdgmfR4_dn48i7v1CAc" />
+  <link rel="canonical" href="/">
+  <link rel="stylesheet" type="text/css" href="/stylesheet.css">
+  <script>
+    function toggle(id) {
+      var el = document.getElementById(id);
+      el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+  </script>
 </head>
+
 <body>
-  <!-- Header -->
-  <nav id="navbar" class="navbar fixed-top navbar-expand-md grey lighten-5 z-depth-1 navbar-light">
-    <div class="container-fluid p-0">
-      
-        <div class="row ml-1 ml-sm-0">
-          <span class="contact-icon text-center" style="line-height: 1em;">
-            <a href="mailto:meilongz@gatech.edu"><i class="fa fa-envelope-square gm-icon"></i></a>
-            <!-- <a href="https://scholar.google.com/citations?userid=UcT4CXoAAAAJ&user=UcT4CXoAAAAJ" target="_blank" title="Google Scholar"><i class="ai ai-google-scholar-square gs-icon"></i></a> -->
-            <a href="https://www.github.com/meilongzhang" target="_blank" title="GitHub"><i class="fab fa-github-square gh-icon"></i></a>
-            <a href="https://www.linkedin.com/in/meilongzhang" target="_blank" title="LinkedIn"><i class="fab fa-linkedin li-icon"></i></a>
-            <!--- <a href="https://www.facebook.com/otilia.stretcu" target="_blank" title="Facebook"><i class="fab fa-facebook-square fb-icon"></i></a> --->
-            <a href="https://twitter.com/meilongzhang" target="_blank" title="Twitter"><i class="fab fa-twitter-square tw-icon"></i></a>
-          </span>
-        </div>
-      
-      <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse text-right" id="navbarNav">
-        <ul class="navbar-nav ml-auto flex-nowrap">
-          <li class="nav-item navbar-active font-weight-bold">
-            <a class="nav-link" href="/">
-              About
-              
-                <span class="sr-only">(current)</span>
-              
-            </a>
-          </li>
-          
-            
-          
-              
-              <li class="nav-item ">
-                  <a class="nav-link" href="/cv/">
-                    Curriculum Vitae
-                    
-                  </a>
-              </li>
-              
-            
-          
-          
-            
-              <li class="nav-item ">
-                  <a class="nav-link" href="/projects/">
-                    Projects
-                    
-                  </a>
-              </li>
-            
-            
-          
-            
-              <li class="nav-item ">
-                  <a class="nav-link" href="/publications/">
-                    Publications
-                    
-                  </a>
-              </li>
-            
-            <!--
-            
-              <li class="nav-item ">
-                  <a class="nav-link" href="/teaching/">
-                    Teaching
-                    
-                  </a>
-              </li>
-            
-              -->
-          
-            
-          
-        </ul>
-      </div>
-    </div>
-  </nav>
+<div class="container">
 
-  <!-- Scrolling Progress Bar -->
-  <progress id="progress" value="0">
-    <div class="progress-container">
-      <span class="progress-bar"></span>
-    </div>
-  </progress>
-
-  <!-- Content -->
-  <div class="content">
-    
-
-<div class="col p-0 pt-4 pb-4">
-  <h1 class="pb-3 title text-left font-weight-bold">Mellon M. Zhang</h1>
-  <h6 class="m-0 mb-2" style="font-size: 0.83em;"></h6>
-  
-      <h6 class="m-0 mb-2" style="font-size: 0.83em;"><a href="https://www.google.com/maps/place/Georgia+Institute+of+Technology/@33.7756178,-84.3988599,17z/data=!3m1!4b1!4m6!3m5!1s0x88f5048aebc34fe3:0xb52ad03e3ad8c50f!8m2!3d33.7756178!4d-84.396285!16zL20vMGYxbmw?entry=ttu&g_ep=EgoyMDI0MTExOC4wIKXMDSoASAFQAw%3D%3D" class="page-description" target="_blank">Georgia Institute of Technology, Atlanta, Georgia, USA </a></h6>
-  
-</div>
-
-<!-- Introduction -->
-
-<div style="display: flex; flex-wrap: wrap;">
-    <div class="text-justify p-0">
-        <div class="col-xs-12 col-sm-6 p-0 pt-2 pb-sm-2 pb-4 pl-sm-4 text-center" style="float: right;">
-          <img class="profile-img img-responsive" src="/assets/img/meilongzhang2.jpg" />
-        </div>
-
-        <p>
-            I am a Machine Learning PhD candidate at <a href="https://www.gatech.edu" target="_blank">Georgia Tech</a> 
-            and a graduate research assistant in the <a href="https://trustworthyrobotics.github.io/" target="_blank">Trustworthy Robotics Lab</a>,
-            advised by Professor <a href="https://glenchou.github.io/" target="_blank">Glen Chou</a>. 
-            I work on representation learning for robust embodied foundation models. Specifically, I am interested in improving the real-time reactivity, scalability, and generalizability of end-to-end (E2E) networks and 
-            vision-language-action (VLA) models for robotics and autonomous driving.
+  <!-- Intro -->
+  <table class="section"><tbody>
+    <tr class="intro-row">
+      <td style="padding:2.5%;width:63%;vertical-align:middle">
+        <p style="text-align:center">
+          <name>Mellon M. Zhang</name>
         </p>
-        
-        <p>
-            Previously, I was a MSECE student at Georgia Tech, working on efficient and hardware-friendly 3D perception algorithms with Professor <a href="https://greenlab.ece.gatech.edu/" target="_blank">Saibal Mukhopadhyay</a>.
-            I graduated from the <a href="https://www.berkeley.edu" target="_blank">University of California, Berkeley</a> in 2023 with a Bachelor's degree in Computer Science. 
-            In my undergrad years, I explored dense associative memories for robust image classification as part of a summer undergraduate research fellowship experience at Georgia Tech.
-            I was also a research assistant and Rose Hills Fellow in the UC Berkeley <a href="https://knightlab.neuro.berkeley.edu/" target="_blank">Knight Lab</a>, working with Professor <a href="https://knightlab.neuro.berkeley.edu/faculty-/robert-t-knight" target="_blank">Robert Knight</a> on circuit-tracing large language foundation models from a neuroscience perspective.
+        <p style="text-align:justify">
+          I am a Machine Learning Ph.D. candidate at <a href="https://www.gatech.edu" target="_blank">Georgia Tech</a>,
+          advised by Prof. <a href="https://glenchou.github.io/" target="_blank">Glen Chou</a>.
+          I work at the intersection of <strong>foundation models and robotics</strong>, toward robots that can reason and act
+          in unstructured, dynamic environments.
+          I have also collaborated closely with Prof. <a href="https://ece.gatech.edu/directory/saibal-mukhopadhyay" target="_blank">Saibal Mukhopadhyay</a>
+          and Prof. <a href="https://faculty.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>.
+          I received my B.A. in Computer Science from <a href="https://www.berkeley.edu" target="_blank">UC Berkeley</a>,
+          where I studied cognitive reasoning in large language models with Prof. <a href="https://knightlab.neuro.berkeley.edu/faculty-/robert-t-knight" target="_blank">Robert Knight</a>
+          and Prof. <a href="https://colala.berkeley.edu/people/piantadosi/" target="_blank">Steven Piantadosi</a>.
         </p>
-    </div>
-</div>
+        <p style="text-align:center">
+          <a href="mailto:meilongz@gatech.edu">Email</a> &nbsp;/&nbsp;
+          <a href="/assets/pdf/MellonResumefa26.pdf" target="_blank">CV</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=o_J41yEAAAAJ&amp;hl=en" target="_blank">Google Scholar</a> &nbsp;/&nbsp;
+          <a href="https://www.github.com/meilongzhang" target="_blank">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/meilongzhang" target="_blank">LinkedIn</a> &nbsp;/&nbsp;
+          <a href="https://twitter.com/meilongzhang" target="_blank">Twitter</a>
+        </p>
+      </td>
+      <td style="padding:2.5%;width:37%;max-width:37%;vertical-align:middle">
+        <img class="profile-img" alt="profile photo" src="/assets/img/meilongzhang2.jpg">
+      </td>
+    </tr>
+  </tbody></table>
 
-<div class="col text-justify p-0">
-  <!---
-    <p>
-        Before I joined CMU, I graduated with an <a href="https://www.cst.cam.ac.uk/admissions/acs" target="_blank">M.Phil. in Advanced Computer Science</a>
-        from the <a href="https://www.cam.ac.uk/" target="_blank">University of Cambridge</a>, UK.
-        In my Master's thesis I used Machine Learning methods to detect and align chromosomes in microscope images,
-        advised by <a href="https://www.cl.cam.ac.uk/~pl219/" target="_blank">Pietro Lió</a>.
-    </p>
---->
-</div>
+  <!-- News -->
+  <table class="section"><tbody>
+    <tr><td class="section-title"><heading>News</heading></td></tr>
+    <tr><td>
+      <ul class="news-list">
+        <li>[2026/06] I will be joining Amazon Last Mile this fall as an Applied Scientist Intern to work on world models and world action models for robot navigation.</li>
+        <li>[2026/06] 🏆 <a href="https://glenchou.github.io/papers/Zhang26b.pdf" target="_blank">On the Adversarial Robustness of Temporal LiDAR Object Detectors</a> received the <span class="award">Best Paper Award</span> at the CVPR 2026 SPAR-3D Workshop!</li>
+        <li>[2026/04] 🎉 I passed my qualifying exam and officially became a Ph.D. candidate!</li>
+        <li>[2026/03] I have been selected as a <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship" target="_blank"><span class="award">Qualcomm Innovation Fellowship Finalist (top 13.3%)</span></a> together with my amazing teammate <a href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang</a>.</li>
+        <li>[2026/03] I will be giving an invited talk at the WACV 2026 <a href="https://topocotwacv26.github.io/" target="_blank">TopoCoT</a> workshop on structured sensing for safe autonomous driving.</li>
+        <li>[2026/02] 🎉 <a href="https://arxiv.org/abs/2511.19878" target="_blank">MAPS</a> was accepted to CVPR 2026! See you in Denver!</li>
+        <li>[2026/02] I will be joining the Toyota Research Institute this summer as a research intern to work on learned policies for mobile manipulation.</li>
+        <li>[2025/12] I received the <span class="award">WACV 2026 Travel Support Award</span>. See you in Tucson!</li>
+        <li>[2025/11] Our work on <a href="https://arxiv.org/abs/2511.19878" target="_blank">MAPS</a> is now out on arXiv. We propose an empirically-driven robust finetuning framework for maintaining broad generalizability during VLM-to-VLA transfer. Our <a href="https://mapsvla.github.io/" target="_blank">project site</a> is also live.</li>
+        <li>[2025/11] 🎉 <a href="https://www.arxiv.org/abs/2506.06944" target="_blank">Towards Streaming LiDAR Object Detection with Point Clouds as Egocentric Sequences</a> was accepted to WACV 2026.</li>
+        <li>[2025/07] My ongoing work in active uncertainty mitigation for LiDAR perception will be supported in part by the <span class="award">Lambda Research Grant</span>!</li>
+        <li>[2025/07] I began my PhD in machine learning at Georgia Tech.</li>
+        <li>[2025/04] 🎉 <a href="https://drive.google.com/file/d/1Kr7taVc91beBuN03f3YrDFGEigRoPoPp/view" target="_blank">Polar Hierarchical Mamba</a> was accepted to the 4DV: Modeling the Dynamic World workshop @ CVPR 2025.</li>
+        <li>[2023/08] I started my MS at Georgia Tech.</li>
+        <li>[2023/05] I graduated from UC Berkeley with a BA in Computer Science.</li>
+        <li>[2022/03] I was awarded a <span class="award">Berkeley SURF Rose Hills Fellowship</span>.</li>
+        <li>[2021/08] I received the 2nd prize at the Georgia Tech Summer Research Symposium.</li>
+        <li>[2021/05] I began my SURE fellowship at Georgia Tech.</li>
+      </ul>
+    </td></tr>
+  </tbody></table>
 
-<!-- News -->
-<div class="news mt-3 p-0">
-  <h1 class="title mb-4 p-0">news</h1>
+  <!-- Research -->
+  <table class="section"><tbody>
+    <tr><td class="section-title" colspan="2">
+      <heading>Research</heading>
+      <p>
+        My research interests lie in <strong>embodied reasoning</strong>, <strong>robot foundation model policies</strong>, and
+        <strong>agentic robots</strong>, unified by a focus on <strong>understanding dynamics</strong>: learning to perceive,
+        reason about, and act within a world in motion.
+        My work spans robot manipulation, navigation, and autonomous driving.
+        Representative works are <span style="background-color:#ecfdf5">highlighted</span>. * denotes equal contribution.
+      </p>
+    </td></tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Jun 24, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I will be joining Amazon Last Mile in Fall 2026 as an Applied Scientist Intern working on multimodal foundation models for perception and planning.</p>
-    </div>
-  </div>
+    <!-- lookingright -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/looking_right.png" alt="Looking Right Is Not Being Right overview"></td>
+      <td class="desc">
+        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">
+          <papertitle>Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes</papertitle>
+        </a>
+        <br>
+        Ziyang Long,
+        Yen-Liang Lin,
+        Shifan Zhu,
+        Allen Tu,
+        <a class="a2" href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Meher Gitika Karumuri</a>,
+        Chenqi Li,
+        Srikumar Sastry,
+        Sarosij Bose,
+        <strong>Mellon M. Zhang</strong>,
+        Hsin-Jung Yang
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2611.26937" target="_blank">Paper</a> /
+        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">Project</a> /
+        <a href="https://github.com/Albertlongzi/looking-right-being-right" target="_blank">Code</a> /
+        <a href="javascript:toggle('lookingright-abs')">Abstract</a> /
+        <a href="javascript:toggle('lookingright-bib')">BibTeX</a>
+        <p id="lookingright-abs" class="abstract">
+          Vision-language agents can reconstruct rooms from video as editable 3D scenes, but convincing renders do not establish geometric accuracy. We introduce a scan-referenced evaluation and use controlled experiments to study reconstruction accuracy, the role of geometric inputs, and agents’ ability to verify and correct their scenes. Our geometric score measures surface, depth, and furniture placement agreement with laser scans of 30 real rooms on a 0–100 scale. The strongest tested agent, GPT-6 Astra, scores 51.4 from video alone, while a dense reconstruction from the same video scores 75.9. Given the point cloud used for that reconstruction, Astra produces an editable scene that scores within three points of it. Agents also inherit input errors: rescaling the supplied geometry changes scene scale almost proportionally. During revision, viewing renders improves appearance more consistently than geometry. Logs of their tool calls show that agents repeatedly measure their inputs but rarely compare them with the scenes they build. To provide this missing check, we introduce a geometric error report that compares each saved scene with the agent’s input points and lists the largest discrepancies. Without new geometric evidence, the report raises the revision gains of GPT-6.1 Terra and Sol by 3.9 and 5.5 points over concurrent controls.
+        </p>
+        <pre id="lookingright-bib" class="bibtex">@misc{long2026lookingright,
+  title         = {Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes},
+  author        = {Long, Ziyang and Lin, Yen-Liang and Zhu, Shifan and Tu, Allen and Karumuri, Meher Gitika and Li, Chenqi and Sastry, Srikumar and Bose, Sarosij and Zhang, Mellon M. and Yang, Hsin-Jung},
+  year          = {2026},
+  eprint        = {2611.26937},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.26937}
+}</pre>
+        <p>A laser-scan-referenced benchmark showing that video-to-scene agents produce convincing renders with inaccurate geometry, plus a geometric error report that improves their revisions.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Apr 17, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I passed my qualifying exam and officially became a Ph.D. candidate!</p>
-    </div>
-  </div>
+    <!-- ocelot -->
+    <tr class="highlight">
+      <td class="thumb"><img src="/assets/img/papers/ocelot.png" alt="OCELOT overview"></td>
+      <td class="desc">
+        <a href="https://ocelot-robot.github.io/" target="_blank">
+          <papertitle>OCELOT: Object-Centric Motion as a Vision-Language Planning Interface for Zero-Shot Robot Manipulation</papertitle>
+        </a>
+        <br>
+        <strong>Mellon M. Zhang*</strong>,
+        <a class="a2" href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang*</a>,
+        <a class="a2" href="https://www.linkedin.com/in/xijia-polina-zhang-4b45b2256/" target="_blank">Zhang Xi-Jia</a>,
+        <a class="a2" href="https://www.shivamaarya.dev/" target="_blank">Shivam Aarya</a>,
+        <a class="a2" href="https://www.linkedin.com/in/sunayna-singh-2364a0274/" target="_blank">Sunayna Singh</a>,
+        <a class="a2" href="https://faculty.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>,
+        <a class="a2" href="https://www.linkedin.com/in/richard-cheng-83838088/" target="_blank">Richard Cheng</a>
+        <br>
+        <span class="venue">Under review</span>
+        <br>
+        <a href="https://ocelot-robot.github.io/" target="_blank">Project</a> /
+        <a href="javascript:toggle('ocelot-abs')">Abstract</a> /
+        <a href="javascript:toggle('ocelot-bib')">BibTeX</a>
+        <p id="ocelot-abs" class="abstract">
+          Robot foundation models typically learn task-level physical reasoning and embodiment-specific control jointly from action-labeled demonstrations, tying their generalization to the scale and diversity of available robot data. We introduce OCELOT, a vision-language model that (1) achieves state-of-the-art metric 3D motion forecasting and (2) is designed to separate visual task reasoning and action-space grounding. Given a single image and a language instruction, OCELOT autonomously selects task-relevant object points and predicts their future metric 3D trajectories, representing the motion needed to accomplish the task without specifying embodiment-specific actions. The model learns this visual reasoning capability from diverse human, robot, and simulated videos without action labels. Its predicted trajectories are then mapped to robot actions entirely through kinematics and optimization, requiring neither additional training data nor a learned action decoder. This separation allows visual task reasoning to benefit from broad video supervision while grounding its predictions in embodiment-specific control at execution time. Extensive evaluations demonstrate state-of-the-art 3D motion forecasting and zero-shot manipulation in simulation and on real robots. Beyond robot control, OCELOT’s trajectories support generative world-model steering, and its pretrained weights provide effective initialization for downstream policies.
+        </p>
+        <pre id="ocelot-bib" class="bibtex">@article{zhang2026ocelot,
+  author  = {Zhang, Mellon M. and Huang, Chengyue and Xi-Jia, Zhang and Aarya, Shivam and
+             Singh, Sunayna and Kira, Zsolt and Chou, Glen and Cheng, Richard},
+  title   = {{OCELOT}: Object-Centric Motion as a Vision-Language Planning Interface
+             for Zero-Shot Robot Manipulation},
+  journal = {arXiv preprint},
+  year    = {2026},
+}</pre>
+        <p>OCELOT predicts metric 3D object motion from video without action labels, and a classical pipeline turns that plan into zero-shot manipulation on any robot.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Mar 13, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I have been selected as a <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship">Qualcomm Innovation Fellowship</a> Finalist together with my amazing teammate <a href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang</a>.</p>
-    </div>
-  </div>
+    <!-- densecritic -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/densecritic.png" alt="DenseCritic overview"></td>
+      <td class="desc">
+        <a href="https://densecritic.github.io/" target="_blank">
+          <papertitle>DenseCritic: Benchmarking Multimodal Judges Beyond Holistic Scores Toward Dense Critiques Across Generation and Understanding</papertitle>
+        </a>
+        <br>
+        <a class="a2" href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang</a>,
+        Jefferson Hernandez,
+        <strong>Mellon M. Zhang</strong>,
+        <a class="a2" href="https://faculty.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>,
+        Kushal Kafle
+        <br>
+        <span class="venue">Under review</span>
+        <br>
+        <a href="https://densecritic.github.io/" target="_blank">Project</a> /
+        <a href="javascript:toggle('densecritic-abs')">Abstract</a> /
+        <a href="javascript:toggle('densecritic-bib')">BibTeX</a>
+        <p id="densecritic-abs" class="abstract">
+          Vision–language models are increasingly adopted as judges across diverse vision tasks. Yet agreement with human scores and preferences reveals little about whether a judge identifies the specific strengths and failures of an output—and can explain them. We introduce <strong>DenseCritic</strong>, a benchmark for evaluating dense critique across image generation, image editing, and instruction following, which groups captioning, visual question answering, and retrieval. Original human observations support two complementary evaluations: freeform critique, testing independent discovery and justification, and question-based verification, testing recognition when a property is explicitly queried. Across 22 judges, recognizing strengths is consistently easier than diagnosing failures. Critique and verification favor different models, and similar overall scores can conceal different precision–recall tradeoffs and failure-detection profiles. DenseCritic evaluates the content of feedback alongside aggregate scores.
+        </p>
+        <pre id="densecritic-bib" class="bibtex">@unpublished{huang2026densecritic,
+  title  = {{DenseCritic}: Benchmarking Multimodal Judges Beyond Holistic
+            Scores Toward Dense Critiques Across Generation and Understanding},
+  author = {Huang, Chengyue and Hernandez, Jefferson and Zhang, Mellon M.
+            and Kira, Zsolt and Kafle, Kushal},
+  year   = {2026}
+}</pre>
+        <p>A benchmark of dense, human-annotated critiques for evaluating how well multimodal judges identify and explain specific strengths and failures.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Mar 4, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I will be giving an invited talk at the WACV 2026 <a href="https://topocotwacv26.github.io/" target="_blank">TopoCoT</a> workshop on structured sensing for safe autonomous driving.</p>
-    </div>
-  </div>
+    <!-- recallworld -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/recallworld.png" alt="RecallWorld overview"></td>
+      <td class="desc">
+        <a href="https://recallworld.github.io/" target="_blank">
+          <papertitle>RecallWorld: Episodic Memory for Persistent Embodied Video World Models</papertitle>
+        </a>
+        <br>
+        Sarosij Bose,
+        <a class="a2" href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Gitika Karumuri</a>,
+        Chenqi Li,
+        Allen Tu,
+        Srikumar Sastry,
+        <strong>Mellon Zhang</strong>,
+        Avinash Ravichandran,
+        <a class="a2" href="https://www.alexander-schwing.de/" target="_blank">Alexander Schwing</a>,
+        Konstantinos Karydis,
+        Amit K. Roy Chowdhury
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2611.28666" target="_blank">Paper</a> /
+        <a href="https://recallworld.github.io/" target="_blank">Project</a> /
+        <a href="javascript:toggle('recallworld-abs')">Abstract</a> /
+        <a href="javascript:toggle('recallworld-bib')">BibTeX</a>
+        <p id="recallworld-abs" class="abstract">
+          Video world models generate plausible novel views but often lack persistent memory, failing to preserve a place’s geometry and appearance when an agent revisits a scene. A central challenge is how previous views should be effectively used for creating memory. Reconstructing them independently underutilizes geometric constraints between nearby views, while repeatedly reconstructing a growing history can propagate later prediction errors into earlier geometry. We introduce RecallWorld, a persistent embodied video world model that jointly reconstructs short multi-view episodes into Scenelets while keeping geometry independent across episodes. Starting from a single source image, camera-aware ray lifting places perspective and native fisheye images in a common world frame, retaining wide-field content for perspective generation. Each generated segment extends the Scenelet memory and conditions subsequent generation. Coverage-based retrieval selects complementary Scenelets from the full history, while target-view visibility is resolved geometrically before appearance fusion, providing consistent memory conditioning for guiding subsequent generation. Across four datasets, RecallWorld improves revisit PSNR over the strongest evaluated baseline by 2.6 dB on partial revisits and 3.9 dB on full cycles, demonstrating substantially stronger preservation of scene identity across exploration and return.
+        </p>
+        <pre id="recallworld-bib" class="bibtex">@misc{bose2026recallworld,
+  title         = {{RecallWorld}: Episodic Memory for Persistent Embodied Video World Models},
+  author        = {Bose, Sarosij and Karumuri, Gitika and Li, Chenqi and Tu, Allen and Sastry, Srikumar and Zhang, Mellon and Ravichandran, Avinash and Schwing, Alexander and Karydis, Konstantinos and {Roy Chowdhury}, Amit K.},
+  year          = {2026},
+  eprint        = {2611.28666},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.28666}
+}</pre>
+        <p>Episodic Scenelet memory lets video world models faithfully preserve scene geometry and appearance when an agent revisits a place.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Feb 20, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p><a href="https://arxiv.org/abs/2511.19878" target="_blank">MAPS</a> was accepted to CVPR 2026! See you in Denver!</p>
-    </div>
-  </div>
+    <!-- dreamtour -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/dreamtour.png" alt="DreamTour examples"></td>
+      <td class="desc">
+        <a href="https://dreamtourls.github.io/" target="_blank">
+          <papertitle>DreamTour: Layout Steering for Training-Free World Exploration</papertitle>
+        </a>
+        <br>
+        Srikumar Sastry,
+        <a class="a2" href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Meher Gitika Karumuri</a>,
+        Chenqi Li,
+        Sarosij Bose,
+        <strong>Mellon M. Zhang</strong>,
+        Allen Tu,
+        Ziyang Long,
+        Yen-Liang Lin,
+        <a class="a2" href="https://www.alexander-schwing.de/" target="_blank">Alexander Schwing</a>,
+        Nathan Jacobs
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2611.33378" target="_blank">Paper</a> /
+        <a href="https://dreamtourls.github.io/" target="_blank">Project</a> /
+        <a href="https://github.com/dreamtourls/DreamTour" target="_blank">Code</a> /
+        <a href="javascript:toggle('dreamtour-abs')">Abstract</a> /
+        <a href="javascript:toggle('dreamtour-bib')">BibTeX</a>
+        <p id="dreamtour-abs" class="abstract">
+          Video diffusion and world models generate plausible videos but do not reliably match the requested camera direction and travel distance. We present DreamTour, a training-free framework that generates camera tours from a single image with more accurate control over camera motion. DreamTour first uses a frozen image inpainting prior to extend the photograph beyond its original field of view while preserving the input pixels. Depth-based rendering of this extended scene along the requested camera path produces approximate target views that serve as spatial guidance. We introduce Layout Steering, which aligns early video latents with these views through decaying low-frequency corrections, leaving later denoising to refine appearance and dynamics. For longer tours, we autoregressively generate the video segments, repeating guidance construction from each segment’s final frame to maintain camera control across the full trajectory. DreamTour improves directional accuracy and travel calibration on VBench while maintaining competitive video quality. On WorldScore, it strengthens camera control and scene consistency across chained movements. Together, these results demonstrate that training-free spatial guidance enables more accurate and consistent camera control in pretrained video diffusion and world models.
+        </p>
+        <pre id="dreamtour-bib" class="bibtex">@misc{sastry2026dreamtour,
+  title         = {{DreamTour}: Layout Steering for Training-Free World Exploration},
+  author        = {Sastry, Srikumar and Karumuri, Meher Gitika and Li, Chenqi and Bose, Sarosij and Zhang, Mellon and Tu, Allen and Long, Ziyang and Lin, Yen-Liang and Schwing, Alexander and Jacobs, Nathan},
+  year          = {2026},
+  eprint        = {2611.33378},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.33378}
+}</pre>
+        <p>Training-free Layout Steering for accurate camera control in pretrained video diffusion and world models.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Feb 11, 2026
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I will be joining the Toyota Research Institute this summer as a research intern to work on learned policies for mobile manipulation.</p>
-    </div>
-  </div>
+    <!-- safemanip -->
+    <tr class="highlight">
+      <td class="thumb"><img src="/assets/img/papers/safemanip.png" alt="SafeManip overview"></td>
+      <td class="desc">
+        <a href="https://arxiv.org/abs/2605.12386" target="_blank">
+          <papertitle>SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation</papertitle>
+        </a>
+        <br>
+        <a class="a2" href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang*</a>,
+        Khang Vo Huynh*,
+        <strong>Mellon M. Zhang</strong>,
+        Sebastian Elbaum,
+        <a class="a2" href="https://faculty.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>,
+        Lu Feng
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2605.12386" target="_blank">Paper</a> /
+        <a href="https://github.com/chengyuehuang511/SafeManip" target="_blank">Code</a> /
+        <a href="javascript:toggle('safemanip-abs')">Abstract</a> /
+        <a href="javascript:toggle('safemanip-bib')">BibTeX</a>
+        <p id="safemanip-abs" class="abstract">
+          Robotic manipulation is typically evaluated by task success, but reaching the correct final state does not guarantee safe execution. A robot may succeed despite contamination, premature release, or incorrect sequencing. These failures are poorly captured by task-completion metrics or isolated state checks because safety often depends on how behavior unfolds over time. We introduce SafeManip, a benchmark for evaluating temporal safety directly from low-level manipulation rollouts across eight physical and semantic categories. SafeManip grounds symbolic manipulation predicates into reusable temporal properties over finite executions, formalized with LTL<sub>f</sub>. We further introduce ManipVerse, a property ontology enabling semantic safety rules generalize across objects, tasks, and environments. Finally, SafeManip introduces per-trigger safety metrics that normalize violations by the safety-relevant opportunities that activate each obligation, accounting for differences in how often those opportunities arise across policies and tasks. We instantiate SafeManip on RoboCasa365 and LIBERO to audit seven state-of-the-art robot foundation-model policies. Our results reveal a gap between task capability and temporal safety: higher task success does not necessarily imply safer execution, successful rollouts can still contain violations, and failure patterns vary systematically across safety categories, task horizons, and manipulation suites. SafeManip provides a reusable layer for evaluating how safely manipulation tasks are executed, not only whether they are completed.
+        </p>
+        <pre id="safemanip-bib" class="bibtex">@misc{huang2026safemanip,
+  title         = {{SafeManip}: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation},
+  author        = {Huang, Chengyue and Huynh, Khang Vo and Zhang, Mellon M. and Elbaum, Sebastian and Kira, Zsolt and Feng, Lu},
+  year          = {2026},
+  eprint        = {2605.12386},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2605.12386}
+}</pre>
+        <p>A temporal-logic benchmark that audits how safely robot foundation-model policies execute manipulation tasks, not just whether they succeed.</p>
+      </td>
+    </tr>
 
-  <div class="row p-0">
-    <div class="col-sm-2 p-0">
-      <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-        Dec 31, 2025
-      </span>
-    </div>
-    <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-      <p>I received the WACV 2026 Travel Support Award. See you in Tucson!</p>
-    </div>
-  </div>
+    <!-- atlasbench -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/atlas_bench.png" alt="ATLAS attack modes"></td>
+      <td class="desc">
+        <a href="https://atlas-lidar.github.io/ATLAS-LiDAR/" target="_blank">
+          <papertitle>ATLAS: A Large-Scale Evaluation Benchmark for Adversarial LiDAR Perception</papertitle>
+        </a>
+        <br>
+        <strong>Mellon M. Zhang*</strong>,
+        <a class="a2" href="https://www.linkedin.com/in/siddhant-panse-5021621a0/" target="_blank">Siddhant Panse*</a>,
+        <a class="a2" href="https://www.linkedin.com/in/zimo-fan-96618b384/" target="_blank">Zimo Fan</a>,
+        <a class="a2" href="https://www.linkedin.com/in/akshal-dhal/" target="_blank">Akshal Dhal</a>,
+        <a class="a2" href="https://www.linkedin.com/in/rishit-sarkar/" target="_blank">Rishit Sarkar</a>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2606.02924" target="_blank">Paper</a> /
+        <a href="https://atlas-lidar.github.io/ATLAS-LiDAR/" target="_blank">Project</a> /
+        <a href="https://github.com/ATLAS-LiDAR/ATLAS-LiDAR" target="_blank">Code</a> /
+        <a href="javascript:toggle('atlasbench-abs')">Abstract</a> /
+        <a href="javascript:toggle('atlasbench-bib')">BibTeX</a>
+        <p id="atlasbench-abs" class="abstract">
+          Autonomous driving perception is typically evaluated on clean benchmark data, yet real-world deployment requires robustness to rare, structured, and potentially adversarial sensor anomalies. This gap is especially critical for LiDAR, where external actors can physically manipulate the sensing process to induce black-box perception failures without accessing the model. Existing LiDAR benchmarks provide little visibility into this failure mode. Prior adversarial LiDAR studies have largely centered on attack hardware, geometric and algorithmic defenses, and early-generation detectors, leaving the robustness of modern perception systems unexplored. To address this evaluation gap, we introduce <strong>ATLAS</strong> (Adversarial Temporal LiDAR Attack Suite), the first large-scale, physically grounded evaluation benchmark for LiDAR perception models under black-box sensor attacks, simulating the two primary attack modes – point injection and point removal – across real driving sequences. Evaluating a broad cross-section of current state-of-the-art LiDAR perception models, ATLAS reveals a surprising robustness asymmetry: models with stronger performance on standard benchmarks tend to better withstand removal attacks, yet are actually more vulnerable to injection attacks than weaker models. We trace this vulnerability to standard object database sampling augmentations, revealing how current training practices can induce architecture-agnostic robustness failures, and study initial directions for mitigating both attack modes. We release the ATLAS generation code to support extensible, reproducible evaluations as attack capabilities evolve, helping make black-box sensor robustness an explicit consideration in future LiDAR perception development.
+        </p>
+        <pre id="atlasbench-bib" class="bibtex">@misc{zhang2026atlasbench,
+  title         = {{ATLAS}: A Large-Scale Evaluation Benchmark for Adversarial {LiDAR} Perception},
+  author        = {Zhang, Mellon M. and Panse, Siddhant and Fan, Zimo and Dhal, Akshal and Sarkar, Rishit and Chou, Glen},
+  year          = {2026},
+  eprint        = {2606.02924},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2606.02924}
+}</pre>
+        <p>The first large-scale benchmark for black-box LiDAR injection and removal attacks, revealing that stronger detectors are more vulnerable to injection.</p>
+      </td>
+    </tr>
 
+    <!-- ATLAS -->
+    <tr class="highlight">
+      <td class="thumb"><img src="/assets/img/papers/atlas.png" alt="ATLAS dataset construction"></td>
+      <td class="desc">
+        <a href="https://glenchou.github.io/papers/Zhang26b.pdf" target="_blank">
+          <papertitle>On the Adversarial Robustness of Temporal LiDAR Object Detectors</papertitle>
+        </a>
+        <br>
+        <strong>Mellon M. Zhang*</strong>,
+        <a class="a2" href="https://www.linkedin.com/in/siddhant-panse-5021621a0/" target="_blank">Siddhant Panse*</a>,
+        <a class="a2" href="https://www.linkedin.com/in/akshal-dhal/" target="_blank">Akshal Dhal</a>,
+        <a class="a2" href="https://www.linkedin.com/in/rishit-sarkar/" target="_blank">Rishit Sarkar</a>,
+        <a class="a2" href="https://www.linkedin.com/in/zimo-fan-96618b384/" target="_blank">Zimo Fan</a>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>
+        <br>
+        <span class="venue">CVPR 2026 @ SPAR-3D, <span class="award">Best Paper Award</span></span>
+        <br>
+        <a href="https://glenchou.github.io/papers/Zhang26b.pdf" target="_blank">Paper</a> /
+        <a href="https://github.com/ATLAS-LiDAR/ATLAS-LiDAR" target="_blank">Code</a> /
+        <a href="javascript:toggle('atlas-abs')">Abstract</a> /
+        <a href="javascript:toggle('atlas-bib')">BibTeX</a>
+        <p id="atlas-abs" class="abstract">
+          Accurate 3D object detection is critical for autonomous driving, yet robustness to adversarial attacks -- such as LiDAR spoofing -- remains underexplored. While recent LiDAR-based detectors leverage temporal context to improve performance, they are only evaluated under benign conditions. In this work, we introduce <strong>ATLAS</strong> (Adversarial Temporal LiDAR Attack Suite), a large-scale, physically grounded benchmark for evaluating spoofing attacks on temporal detectors. ATLAS simulates realistic sensor-level attacks by injecting structured adversarial point clouds into multi-frame sequences. Our results reveal a counterintuitive trend: temporal models are consistently more vulnerable than single-frame baselines, with attack success rates increasing with memory length. We further observe systematic overconfidence on spoofed objects, indicating a failure to distinguish corrupted history from reliable inputs. Together, these findings show that temporal aggregation -- when built on the assumption of clean observations -- becomes a liability under adversarial perturbations, motivating the need for uncertainty-aware temporal perception.
+        </p>
+        <pre id="atlas-bib" class="bibtex">@inproceedings{zhang2026adversarial,
+  title     = {On the Adversarial Robustness of Temporal {LiDAR} Object Detectors},
+  author    = {Zhang, Mellon M. and Panse, Siddhant and Dhal, Akshal and Sarkar, Rishit and Fan, Zimo and Chou, Glen},
+  booktitle = {CVPR Workshop on Security, Privacy, and Adversarial Robustness in 3D Generative Vision Models (SPAR-3D)},
+  year      = {2026}
+}</pre>
+        <p>We introduce ATLAS, a benchmark for LiDAR spoofing attacks on temporal detectors, and find that temporal models are more vulnerable than single-frame baselines.</p>
+      </td>
+    </tr>
 
+    <!-- MAPS -->
+    <tr class="highlight">
+      <td class="thumb"><img src="/assets/img/papers/maps.png" alt="MAPS overview"></td>
+      <td class="desc">
+        <a href="https://mapsvla.github.io/" target="_blank">
+          <papertitle>MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization</papertitle>
+        </a>
+        <br>
+        <a class="a2" href="https://chengyuehuang511.github.io/" target="_blank">Chengyue Huang*</a>,
+        <strong>Mellon M. Zhang*</strong>,
+        <a class="a2" href="https://www.linkedin.com/in/rbazarcon/" target="_blank">Robert Azarcon</a>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>,
+        <a class="a2" href="https://faculty.cc.gatech.edu/~zk15/" target="_blank">Zsolt Kira</a>
+        <br>
+        <span class="venue">CVPR 2026</span>
+        <br>
+        <a href="https://arxiv.org/abs/2511.19878" target="_blank">Paper</a> /
+        <a href="https://mapsvla.github.io/" target="_blank">Project</a> /
+        <a href="https://github.com/chengyuehuang511/MAPS-VLA" target="_blank">Code</a> /
+        <a href="javascript:toggle('maps-abs')">Abstract</a> /
+        <a href="javascript:toggle('maps-bib')">BibTeX</a>
+        <p id="maps-abs" class="abstract">
+          Vision-Language-Action (VLA) models inherit strong priors from pretrained Vision-Language Models (VLMs), but naïve fine-tuning often disrupts these representations and harms generalization. Existing fixes -- freezing modules or applying uniform regularization -- either overconstrain adaptation or ignore the differing roles of VLA components. We present MAPS (Module-Wise Proximity Scheduling), the first robust fine-tuning framework for VLAs. Through systematic analysis, we uncover an empirical order in which proximity constraints should be relaxed to balance stability and flexibility. MAPS linearly schedules this relaxation, enabling visual encoders to stay close to their pretrained priors while action-oriented language layers adapt more freely. MAPS is parameter-free, data-free, and plug-and-play with existing architectures. Across MiniVLA-VQ, MiniVLA-OFT, OpenVLA-OFT, and benchmarks like LIBERO, CALVIN, and SimplerEnv, MAPS boosts both in- and out-of-distribution performance (up to +30%). Our findings highlight empirically guided proximity to pretrained VLMs as a simple yet powerful principle for scalable VLA adaptation.
+        </p>
+        <pre id="maps-bib" class="bibtex">@inproceedings{huang2026maps,
+  title     = {{MAPS}: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better {VLA} Generalization},
+  author    = {Huang, Chengyue and Zhang, Mellon M. and Azarcon, Robert and Chou, Glen and Kira, Zsolt},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2026},
+}</pre>
+        <p>The first robust fine-tuning framework for VLAs: a parameter-free, data-free schedule of module-wise proximity constraints that boosts in- and out-of-distribution performance by up to 30%.</p>
+      </td>
+    </tr>
 
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Nov 25, 2025
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Our work on <a href="https://arxiv.org/abs/2511.19878" target="_blank">MAPS</a> is 
-          now out on arXiv. We propose an empirically-driven robust finetuning framework for 
-          maintaining broad generalizability during VLM-to-VLA transfer. 
-          Our <a href="https://mapsvla.github.io/" target="_blank">project site</a> is also live.
-  </p>
-      </div>
-    </div>
+    <!-- PFCF -->
+    <tr class="highlight">
+      <td class="thumb"><img src="/assets/img/papers/pfcf.png" alt="PFCF pipeline"></td>
+      <td class="desc">
+        <a href="https://www.arxiv.org/abs/2506.06944" target="_blank">
+          <papertitle>Towards Streaming LiDAR Object Detection with Point Clouds as Egocentric Sequences</papertitle>
+        </a>
+        <br>
+        <strong>Mellon M. Zhang</strong>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>,
+        <a class="a2" href="https://ece.gatech.edu/directory/saibal-mukhopadhyay" target="_blank">Saibal Mukhopadhyay</a>
+        <br>
+        <span class="venue">WACV 2026</span>
+        <br>
+        <a href="https://www.arxiv.org/abs/2506.06944" target="_blank">Paper</a> /
+        <a href="https://github.com/meilongzhang/Polar-Hierarchical-Mamba" target="_blank">Code</a> /
+        <a href="javascript:toggle('pfcf-abs')">Abstract</a> /
+        <a href="javascript:toggle('pfcf-bib')">BibTeX</a>
+        <p id="pfcf-abs" class="abstract">
+          Accurate and low-latency 3D object detection is essential for autonomous driving, where safety hinges on both rapid response and reliable perception. While rotating LiDAR sensors are widely adopted for their robustness and fidelity, current detectors face a trade-off: streaming methods process partial polar sectors on the fly for fast updates but suffer from limited visibility, cross-sector dependencies, and distortions from retrofitted Cartesian designs, whereas full-scan methods achieve higher accuracy but are bottlenecked by the inherent latency of a LiDAR revolution. We propose <strong>Polar-Fast-Cartesian-Full (PFCF)</strong>, a hybrid detector that combines fast polar processing for intra-sector feature extraction with accurate Cartesian reasoning for full-scene understanding. Central to PFCF is a custom Mamba SSM-based streaming backbone with dimensionally-decomposed convolutions that avoids distortion-heavy planes, enabling parameter-efficient, translation-invariant, and distortion-robust polar representation learning. Local sector features are extracted via this backbone, then accumulated into a sector feature buffer to enable efficient inter-sector communication through a full-scan backbone. PFCF establishes a new Pareto frontier on the Waymo Open dataset, surpassing prior streaming baselines by 10% mAP and matching full-scan accuracy at twice the update rate.
+        </p>
+        <pre id="pfcf-bib" class="bibtex">@inproceedings{zhang2026streaming,
+  title     = {Towards Streaming {LiDAR} Object Detection with Point Clouds as Egocentric Sequences},
+  author    = {Zhang, Mellon M. and Chou, Glen and Mukhopadhyay, Saibal},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2026}
+}</pre>
+        <p>PFCF is a hybrid polar/Cartesian streaming detector that matches full-scan accuracy at twice the update rate on Waymo Open.</p>
+      </td>
+    </tr>
 
+    <!-- PHiM -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/phim.png" alt="PHiM pipeline"></td>
+      <td class="desc">
+        <a href="https://drive.google.com/file/d/1Kr7taVc91beBuN03f3YrDFGEigRoPoPp/view" target="_blank">
+          <papertitle>Polar Hierarchical Mamba</papertitle>
+        </a>
+        <br>
+        <strong>Mellon M. Zhang</strong>,
+        <a class="a2" href="https://glenchou.github.io/" target="_blank">Glen Chou</a>
+        <br>
+        <span class="venue">CVPR 2025 @ 4DV</span>
+        <br>
+        <a href="https://drive.google.com/file/d/1Kr7taVc91beBuN03f3YrDFGEigRoPoPp/view" target="_blank">Paper</a> /
+        <a href="https://github.com/meilongzhang/Polar-Hierarchical-Mamba" target="_blank">Code</a> /
+        <a href="javascript:toggle('phim-abs')">Abstract</a> /
+        <a href="javascript:toggle('phim-bib')">BibTeX</a>
+        <p id="phim-abs" class="abstract">
+          Accurate and efficient object detection is a crucial component for fully autonomous self-driving. LiDAR sensors are employed to augment or replace cameras for more robustness in diverse driving situations, making object detection on LiDAR point clouds a critical area of research and improvement. Traditional approaches to LiDAR object detection wait for a full 360 degree turn of the scanning sensor before processing the entire point cloud in one go, introducing significant latency and lowering throughput. Previous streaming approaches use the raw LiDAR polar coordinate system to process egocentric partial scans of point clouds, but rely on translation-invariant convolutions, which are incompatible with polar coordinates and lead to performance degradation. In this paper, we show that the reliance on convolutions is not necessary and propose a Mamba-only backbone with Polar Hierarchical Mamba (PHiM) blocks, aggregating per-point features within each partial scan with a local bidirectional state space model and capturing higher-level global features in a streaming fashion with a global forward state space model. Our model on the Waymo Open dataset demonstrates 10% performance improvement from the previous leading polar-based detector, featuring state of the art performance among all polar-based methods while being competitive with existing Cartesian-based detectors with a 2x improvement in processing throughput evaluated as predictions per second.
+        </p>
+        <pre id="phim-bib" class="bibtex">@inproceedings{zhang2025phim,
+  title     = {Polar Hierarchical Mamba},
+  author    = {Zhang, Mellon M. and Chou, Glen},
+  booktitle = {CVPR Workshop on 4D Vision: Modeling the Dynamic World},
+  year      = {2025}
+}</pre>
+        <p>A Mamba-only streaming backbone for polar LiDAR detection with 2x throughput over Cartesian detectors.</p>
+      </td>
+    </tr>
 
+  </tbody></table>
 
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Nov 9, 2025
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Our work on <a href="https://www.arxiv.org/abs/2506.06944" target="_blank">Towards Streaming LiDAR Object Detection with Point Clouds as Egocentric Sequences</a> was accepted to WACV 2026.
-</p>
-      </div>
-    </div>
+  <!-- Experiences -->
+  <table class="section"><tbody>
+    <tr><td class="section-title" colspan="2"><heading>Experiences</heading></td></tr>
+    <tr>
+      <td class="logo"><img src="/assets/img/logos/amazon.png" alt="Amazon logo"></td>
+      <td class="exp">
+        <a href="https://www.amazon.science/" target="_blank"><papertitle>Amazon</papertitle></a>
+        <br><em>2026.09 - Present</em>
+        <br><strong>Applied Scientist Intern</strong>, Last Mile Autonomous Delivery Robotics Team<br>Research Advisors: <a href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Gitika Karumuri</a>, Prof. <a href="https://www.alexander-schwing.de/" target="_blank">Alexander Schwing</a>
+      </td>
+    </tr>
+    <tr>
+      <td class="logo"><img src="/assets/img/logos/tri.png" alt="Toyota Research Institute (TRI) logo"></td>
+      <td class="exp">
+        <a href="https://www.tri.global/" target="_blank"><papertitle>Toyota Research Institute</papertitle></a>
+        <br><em>2026.06 - 2026.09</em>
+        <br><strong>Robotics Research Intern</strong>, Mobile Manipulation Team<br>Research Advisor: Dr. <a href="https://www.linkedin.com/in/richard-cheng-83838088/" target="_blank">Richard Cheng</a>
+      </td>
+    </tr>
+    <tr>
+      <td class="logo"><img src="/assets/img/logos/gatech.png" alt="Georgia Institute of Technology logo"></td>
+      <td class="exp">
+        <a href="https://www.gatech.edu/" target="_blank"><papertitle>Georgia Institute of Technology</papertitle></a>
+        <br><em>2023.08 - Present</em>
+        <br><strong>Ph.D. Candidate in Machine Learning</strong><br>Thesis Advisor: Prof. <a href="https://glenchou.github.io/" target="_blank">Glen Chou</a>
+      </td>
+    </tr>
+    <tr>
+      <td class="logo"><img src="/assets/img/logos/gatech.png" alt="Georgia Institute of Technology logo"></td>
+      <td class="exp">
+        <a href="https://www.gatech.edu/" target="_blank"><papertitle>Georgia Institute of Technology</papertitle></a>
+        <br><em>2021.05 - 2021.08</em>
+        <br><strong>Summer Undergraduate Research Engagement (SURE) Fellow</strong><br>Research Advisor: Prof. <a href="https://ece.gatech.edu/directory/saibal-mukhopadhyay" target="_blank">Saibal Mukhopadhyay</a>
+      </td>
+    </tr>
+    <tr>
+      <td class="logo"><img src="/assets/img/logos/berkeley.png" alt="University of California, Berkeley logo"></td>
+      <td class="exp">
+        <a href="https://www.berkeley.edu/" target="_blank"><papertitle>University of California, Berkeley</papertitle></a>
+        <br><em>2019.08 - 2023.05</em>
+        <br><strong>B.A. in Computer Science</strong><br>Research Advisors: Prof. <a href="https://knightlab.neuro.berkeley.edu/faculty-/robert-t-knight" target="_blank">Robert Knight</a>, Prof. <a href="https://colala.berkeley.edu/people/piantadosi/" target="_blank">Steven Piantadosi</a>
+      </td>
+    </tr>
+  </tbody></table>
 
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Jul 25, 2025
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>My ongoing work in active uncertainty mitigation for LiDAR perception will be supported in part by the Lambda Research Grant!
-</p>
-      </div>
-    </div>
+  <!-- Services -->
+  <table class="section"><tbody>
+    <tr><td class="section-title"><heading>Services</heading></td></tr>
+    <tr><td>
+      <ul class="list">
+        <li><strong>Reviewer:</strong> ICRA 2027; CoRL 2025, 2026; IEEE RA-L; Workshops: DeLTa @ ICLR 2026, SPAR-3D @ CVPR 2026, 4DV @ CVPR 2026, FoGen @ ICML 2026</li>
+        <li><strong>Workshop Organizer:</strong> ICLR 2027 Workshop on Scaling Collective Experience: A New Axis for Agent Learning (under review)</li>
+        <li><strong>Invited Talk:</strong> <a href="https://topocotwacv26.github.io/" target="_blank">TopoCoT @ WACV 2026</a>, &ldquo;Structured Sensing for Active Uncertainty Mitigation in Autonomous Driving&rdquo;</li>
+        <li><strong>Teaching Assistant:</strong> CSE 7850 Machine Learning in Computational Biology, Georgia Tech (Spring 2026); AE 2610 Introduction to Experimental Methods in Aerospace, Georgia Tech (Fall 2025)</li>
+      </ul>
+    </td></tr>
+  </tbody></table>
 
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Jul 22, 2025
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I began my PhD in machine learning at Georgia Tech.
-</p>
-      </div>
-    </div>
-
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Apr 28, 2025
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Our work on <a href="https://drive.google.com/file/d/1Kr7taVc91beBuN03f3YrDFGEigRoPoPp/view" target="_blank">Polar Hierarchical Mamba</a> was accepted to the 4DV: Modeling the Dynamic World workshop @ CVPR 2025.
-</p>
-      </div>
-    </div>
-  
-
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Aug 1, 2023
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I started my MS at Georgia Tech.
-</p>
-      </div>
-    </div>
-
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          May 13, 2023
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I graduated from UC Berkeley with a BA in Computer Science.
-</p>
-      </div>
-    </div>
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Mar 30, 2022
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I was awarded a Berkeley SURF Rose Hills Fellowship.
-</p>
-      </div>
-    </div>
-  
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Aug 26, 2021
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I received the 2nd prize at the Georgia Tech Summer Research Symposium.
-</p>
-      </div>
-    </div>
-  
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          May 24, 2021
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>I began my SURE fellowship at Georgia Tech.
-</p>
-      </div>
-    </div>
-  
-  <!--
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Oct 1, 2019
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Our work on <a href="https://papers.nips.cc/paper/9076-graph-agreement-models-for-semi-supervised-learning" target="https://papers.nips.cc/paper/9076-graph-agreement-models-for-semi-supervised-learning">graph-agreement models for semi-supervised learning</a> was accepted at NeurIPS 2019.
-</p>
-      </div>
-    </div>
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Apr 5, 2019
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Organizing a workshop on <a href="https://www.amtl-workshop.org/home" target="https://www.amtl-workshop.org/home">Adaptive &amp; Multitask Learning</a> at ICML 2019.
-</p>
-      </div>
-    </div>
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Mar 27, 2019
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Our work on  <a href="https://arxiv.org/abs/1903.09848" target="https://arxiv.org/abs/1903.09848">curriculum learning for machine translation</a> was accepted for oral presentation at NAACL 2019.
-</p>
-      </div>
-    </div>
-  
-    <div class="row p-0">
-      <div class="col-sm-2 p-0">
-        <span class="badge light-green darken-1 font-weight-bold text-uppercase align-middle date ml-3">
-          Apr 27, 2018
-        </span>
-      </div>
-      <div class="col-sm-10 mt-2 mt-sm-0 ml-3 ml-md-0 p-0 font-weight-light text">
-        <p>Thank you <a href="https://www.cs.cmu.edu/cmlh-cfp" target="https://www.cs.cmu.edu/cmlh-cfp">CMLH</a> for the <a href="https://www.cs.cmu.edu/cmlh-cfp/fellowships" target="https://www.cs.cmu.edu/cmlh-cfp/fellowships">fellowship in digital health</a> in support of our work on Parkinson’s disease.
-</p>
-      </div>
-    </div>
-  -->
-  <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=HDyXq2kNCH9gpYAwCCzTgwMYHvVS6dVjhaVMyByFG3w'></script>
-</div>
-
-
-  </div>
+  <!-- Honors and Awards -->
+  <table class="section"><tbody>
+    <tr><td class="section-title"><heading>Honors and Awards</heading></td></tr>
+    <tr><td>
+      <ul class="list">
+        <li><span class="date">2026</span><strong>Best Paper Award</strong>, CVPR 2026 @ SPAR-3D</li>
+        <li><span class="date">2026</span><strong>Qualcomm Innovation Fellowship Finalist</strong>, North America <span class="award">(top 13.3%)</span></li>
+        <li><span class="date">2025</span><strong>WACV 2026 Travel Grant Award</strong></li>
+        <li><span class="date">2025</span><strong>Lambda Labs Research Grant</strong></li>
+        <li><span class="date">2022</span><strong>UC Berkeley Rose Hills Fellowship</strong>, one of 45 campus-wide recipients</li>
+        <li><span class="date">2021</span><strong>Georgia Tech SURE Fellowship</strong>, one of 50 recipients selected nationally</li>
+        <li><span class="date">2021</span><strong>2nd Prize</strong>, Georgia Tech Summer Research Symposium</li>
+      </ul>
+    </td></tr>
+  </tbody></table>
 
   <!-- Footer -->
-  <footer>
-    &copy; Copyright 2024 Meilong Zhang.
-    
-    
-  </footer>
+  <table class="section"><tbody>
+    <tr><td class="footer">
+      <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=200&t=tt&d=HDyXq2kNCH9gpYAwCCzTgwMYHvVS6dVjhaVMyByFG3w"></script>
+      <br>
+      Template adapted from <a href="https://jonbarron.info/" target="_blank">Jon Barron</a>.
+    </td></tr>
+  </tbody></table>
 
-  <!-- Core JavaScript Files -->
-  <script src="/assets/js/jquery.min.js" type="text/javascript"></script>
-  <script src="/assets/js/popper.min.js" type="text/javascript"></script>
-  <script src="/assets/js/bootstrap.min.js" type="text/javascript"></script>
-  <script src="/assets/js/mdb.min.js" type="text/javascript"></script>
-  <script async="" src="https://cdnjs.cloudflare.com/ajax/libs/masonry/4.2.2/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
-  <script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML"></script>
-  <script src="/assets/js/common.js"></script>
-
-  <!-- Scrolling Progress Bar -->
-  <script type="text/javascript">
-    $(document).ready(function() {
-      var navbarHeight = $('#navbar').outerHeight(true);
-      $('body').css({ 'padding-top': navbarHeight });
-      $('progress-container').css({ 'padding-top': navbarHeight });
-      var progressBar = $('#progress');
-      progressBar.css({ 'top': navbarHeight });
-      var getMax = function() { return $(document).height() - $(window).height(); }
-      var getValue = function() { return $(window).scrollTop(); }   
-      // Check if the browser supports the progress element.
-      if ('max' in document.createElement('progress')) {
-        // Set the 'max' attribute for the first time.
-        progressBar.attr({ max: getMax() });
-        progressBar.attr({ value: getValue() });
-    
-        $(document).on('scroll', function() {
-          // On scroll only the 'value' attribute needs to be calculated.
-          progressBar.attr({ value: getValue() });
-        });
-
-        $(window).resize(function() {
-          var navbarHeight = $('#navbar').outerHeight(true);
-          $('body').css({ 'padding-top': navbarHeight });
-          $('progress-container').css({ 'padding-top': navbarHeight });
-          progressBar.css({ 'top': navbarHeight });
-          // On resize, both the 'max' and 'value' attributes need to be calculated.
-          progressBar.attr({ max: getMax(), value: getValue() });
-        });
-      } else {
-        var max = getMax(), value, width;
-        var getWidth = function() {
-          // Calculate the window width as a percentage.
-          value = getValue();
-          width = (value/max) * 100;
-          width = width + '%';
-          return width;
-        }
-        var setWidth = function() { progressBar.css({ width: getWidth() }); };
-        setWidth();
-        $(document).on('scroll', setWidth);
-        $(window).on('resize', function() {
-          // Need to reset the 'max' attribute.
-          max = getMax();
-          setWidth();
-        });
-      }
-    });
-  </script>
-
-  <!-- Code Syntax Highlighting -->
-  <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet">
-  <script src="/assets/js/highlight.pack.js"></script>
-  <script>hljs.initHighlightingOnLoad();</script>
-
-  <!-- Script Used for Randomizing the Projects Order -->
-  <!-- <script type="text/javascript">
-    $.fn.shuffleChildren = function() {
-      $.each(this.get(), function(index, el) {
-        var $el = $(el);
-        var $find = $el.children();
-
-        $find.sort(function() {
-          return 0.5 - Math.random();
-        });
-
-        $el.empty();
-        $find.appendTo($el);
-      });
-    };
-    $("#projects").shuffleChildren();
-  </script> -->
-
-  <!-- Project Cards Layout -->
-  <script type="text/javascript">
-    var $grid = $('#projects');
-
-    // $grid.masonry({ percentPosition: true });
-    // $grid.masonry('layout');
-
-    // Trigger after images load.
-    $grid.imagesLoaded().progress(function() {
-      $grid.masonry({ percentPosition: true });
-      $grid.masonry('layout');
-    });
-  </script>
-
-  <!-- Enable Tooltips -->
-  <script type="text/javascript">
-    $(function () {
-      $('[data-toggle="tooltip"]').tooltip()
-    })
-  </script>
-
-  <!-- Google Analytics -->
-  <script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-    ga('create', '', 'auto');
-    ga('send', 'pageview');
-  </script>
+</div>
 </body>
 </html>
