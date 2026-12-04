@@ -180,48 +180,6 @@
       </p>
     </td></tr>
 
-    <!-- lookingright -->
-    <tr>
-      <td class="thumb"><img src="/assets/img/papers/looking_right.png" alt="Looking Right Is Not Being Right overview"></td>
-      <td class="desc">
-        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">
-          <papertitle>Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes</papertitle>
-        </a>
-        <br>
-        Ziyang Long,
-        Yen-Liang Lin,
-        Shifan Zhu,
-        Allen Tu,
-        <a class="a2" href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Meher Gitika Karumuri</a>,
-        Chenqi Li,
-        Srikumar Sastry,
-        Sarosij Bose,
-        <strong>Mellon M. Zhang</strong>,
-        Hsin-Jung Yang
-        <br>
-        <span class="venue">arXiv Preprint</span>
-        <br>
-        <a href="https://arxiv.org/abs/2611.26937" target="_blank">Paper</a> /
-        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">Project</a> /
-        <a href="https://github.com/Albertlongzi/looking-right-being-right" target="_blank">Code</a> /
-        <a href="javascript:toggle('lookingright-abs')">Abstract</a> /
-        <a href="javascript:toggle('lookingright-bib')">BibTeX</a>
-        <p id="lookingright-abs" class="abstract">
-          Vision-language agents can reconstruct rooms from video as editable 3D scenes, but convincing renders do not establish geometric accuracy. We introduce a scan-referenced evaluation and use controlled experiments to study reconstruction accuracy, the role of geometric inputs, and agents’ ability to verify and correct their scenes. Our geometric score measures surface, depth, and furniture placement agreement with laser scans of 30 real rooms on a 0–100 scale. The strongest tested agent, GPT-6 Astra, scores 51.4 from video alone, while a dense reconstruction from the same video scores 75.9. Given the point cloud used for that reconstruction, Astra produces an editable scene that scores within three points of it. Agents also inherit input errors: rescaling the supplied geometry changes scene scale almost proportionally. During revision, viewing renders improves appearance more consistently than geometry. Logs of their tool calls show that agents repeatedly measure their inputs but rarely compare them with the scenes they build. To provide this missing check, we introduce a geometric error report that compares each saved scene with the agent’s input points and lists the largest discrepancies. Without new geometric evidence, the report raises the revision gains of GPT-6.1 Terra and Sol by 3.9 and 5.5 points over concurrent controls.
-        </p>
-        <pre id="lookingright-bib" class="bibtex">@misc{long2026lookingright,
-  title         = {Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes},
-  author        = {Long, Ziyang and Lin, Yen-Liang and Zhu, Shifan and Tu, Allen and Karumuri, Meher Gitika and Li, Chenqi and Sastry, Srikumar and Bose, Sarosij and Zhang, Mellon M. and Yang, Hsin-Jung},
-  year          = {2026},
-  eprint        = {2611.26937},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2611.26937}
-}</pre>
-        <p>A laser-scan-referenced benchmark showing that video-to-scene agents produce convincing renders with inaccurate geometry, plus a geometric error report that improves their revisions.</p>
-      </td>
-    </tr>
-
     <!-- ocelot -->
     <tr class="highlight">
       <td class="thumb"><img src="/assets/img/papers/ocelot.png" alt="OCELOT overview"></td>
@@ -289,6 +247,48 @@
   year   = {2026}
 }</pre>
         <p>A benchmark of dense, human-annotated critiques for evaluating how well multimodal judges identify and explain specific strengths and failures.</p>
+      </td>
+    </tr>
+
+    <!-- lookingright -->
+    <tr>
+      <td class="thumb"><img src="/assets/img/papers/looking_right.png" alt="Looking Right Is Not Being Right overview"></td>
+      <td class="desc">
+        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">
+          <papertitle>Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes</papertitle>
+        </a>
+        <br>
+        Ziyang Long,
+        Yen-Liang Lin,
+        Shifan Zhu,
+        Allen Tu,
+        <a class="a2" href="https://www.linkedin.com/in/meher-gitika-9028b311b/" target="_blank">Meher Gitika Karumuri</a>,
+        Chenqi Li,
+        Srikumar Sastry,
+        Sarosij Bose,
+        <strong>Mellon M. Zhang</strong>,
+        Hsin-Jung Yang
+        <br>
+        <span class="venue">arXiv Preprint</span>
+        <br>
+        <a href="https://arxiv.org/abs/2611.26937" target="_blank">Paper</a> /
+        <a href="https://albertlongzi.github.io/looking-right-being-right/" target="_blank">Project</a> /
+        <a href="https://github.com/Albertlongzi/looking-right-being-right" target="_blank">Code</a> /
+        <a href="javascript:toggle('lookingright-abs')">Abstract</a> /
+        <a href="javascript:toggle('lookingright-bib')">BibTeX</a>
+        <p id="lookingright-abs" class="abstract">
+          Vision-language agents can reconstruct rooms from video as editable 3D scenes, but convincing renders do not establish geometric accuracy. We introduce a scan-referenced evaluation and use controlled experiments to study reconstruction accuracy, the role of geometric inputs, and agents’ ability to verify and correct their scenes. Our geometric score measures surface, depth, and furniture placement agreement with laser scans of 30 real rooms on a 0–100 scale. The strongest tested agent, GPT-6 Astra, scores 51.4 from video alone, while a dense reconstruction from the same video scores 75.9. Given the point cloud used for that reconstruction, Astra produces an editable scene that scores within three points of it. Agents also inherit input errors: rescaling the supplied geometry changes scene scale almost proportionally. During revision, viewing renders improves appearance more consistently than geometry. Logs of their tool calls show that agents repeatedly measure their inputs but rarely compare them with the scenes they build. To provide this missing check, we introduce a geometric error report that compares each saved scene with the agent’s input points and lists the largest discrepancies. Without new geometric evidence, the report raises the revision gains of GPT-6.1 Terra and Sol by 3.9 and 5.5 points over concurrent controls.
+        </p>
+        <pre id="lookingright-bib" class="bibtex">@misc{long2026lookingright,
+  title         = {Looking Right Is Not Being Right: Evaluating the Geometry of Agent-Built 3D Scenes},
+  author        = {Long, Ziyang and Lin, Yen-Liang and Zhu, Shifan and Tu, Allen and Karumuri, Meher Gitika and Li, Chenqi and Sastry, Srikumar and Bose, Sarosij and Zhang, Mellon M. and Yang, Hsin-Jung},
+  year          = {2026},
+  eprint        = {2611.26937},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.26937}
+}</pre>
+        <p>A laser-scan-referenced benchmark showing that video-to-scene agents produce convincing renders with inaccurate geometry, plus a geometric error report that improves their revisions.</p>
       </td>
     </tr>
 
