@@ -301,3 +301,40 @@ td.exp {
   color: #065f46;
   min-height: 1.4em;
 }
+
+/* Representative / all publications toggle */
+.pub-toggle {
+  display: inline-flex;
+  border: 1px solid #a7f3d0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.pub-toggle button {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 13px;
+  padding: 5px 14px;
+  border: 0;
+  background: #fff;
+  color: #065f46;
+  cursor: pointer;
+}
+
+.pub-toggle button + button {
+  border-left: 1px solid #a7f3d0;
+}
+
+.pub-toggle button[aria-pressed="true"] {
+  background: #059669;
+  color: #fff;
+}
+
+.pub-toggle button:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: -2px;
+}
+
+table.research.rep-only tr:not(.highlight):not(.research-intro) {
+  display: none;
+}

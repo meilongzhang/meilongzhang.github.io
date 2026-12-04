@@ -8,7 +8,7 @@
   <meta name="description" content="This is the personal website of Mellon Zhang">
   <meta name="google-site-verification" content="o96rnKTfgYJIDLYLNQ61cg7CJdgmfR4_dn48i7v1CAc" />
   <link rel="canonical" href="/">
-  <link rel="stylesheet" type="text/css" href="/stylesheet.css?v=3">
+  <link rel="stylesheet" type="text/css" href="/stylesheet.css?v=4">
   <script>
     function toggle(id) {
       var el = document.getElementById(id);
@@ -168,8 +168,8 @@
   </tbody></table>
 
   <!-- Research -->
-  <table class="section"><tbody>
-    <tr><td class="section-title" colspan="2">
+  <table class="section research" id="research"><tbody>
+    <tr class="research-intro"><td class="section-title" colspan="2">
       <heading>Research</heading>
       <p>
         My research interests lie in <strong>embodied reasoning</strong>, <strong>robot foundation model policies</strong>, and
@@ -178,6 +178,22 @@
         My work spans robot manipulation, navigation, and autonomous driving.
         Representative works are <span style="background-color:#ecfdf5">highlighted</span>. * denotes equal contribution.
       </p>
+      <div class="pub-toggle" role="group" aria-label="Filter publications">
+        <button type="button" data-filter="rep" aria-pressed="true">Show Representative</button>
+        <button type="button" data-filter="all" aria-pressed="false">Show All</button>
+      </div>
+      <script>
+        (function () {
+          var table = document.getElementById('research');
+          var buttons = table.querySelectorAll('.pub-toggle button');
+          function set(mode) {
+            table.classList.toggle('rep-only', mode === 'rep');
+            buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === mode)); });
+          }
+          buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-filter')); }); });
+          set('rep');
+        })();
+      </script>
     </td></tr>
 
     <!-- ocelot -->
